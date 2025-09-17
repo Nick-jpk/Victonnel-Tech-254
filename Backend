@@ -1,0 +1,5 @@
+mkdir vpn-backend
+cd vpn-backend
+npm init -y
+npm install express mongoose multer bcrypt jsonwebtoken cors dotenv
+mkdir uploads
