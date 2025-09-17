@@ -1,0 +1,3 @@
+npx create-react-app vpn-frontend
+cd vpn-frontend
+npm install axios react-router-dom
